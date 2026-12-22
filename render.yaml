@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: magdeburg-car-parks
+    runtime: static
+    buildCommand: echo "No build needed"
+    staticPublishPath: ./site
